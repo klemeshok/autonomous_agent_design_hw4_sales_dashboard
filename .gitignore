@@ -1,0 +1,9 @@
+*_api.txt
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.deepeval/
+.DS_Store
+*.zip
